@@ -1,0 +1,39 @@
+	*{
+			margin: 0;
+		}
+
+		body{
+			background-color: #1e1e1e;
+		}
+		.list {
+			border: solid white 2px;
+			background-color: #1e1e1e;
+			color: white;
+			border-radius: 20px;
+			width: 400px;
+			height: 600px;
+			padding: 15px;
+			font-family: "Josefin Sans", sans-serif;
+			user-select: none;
+		}
+
+		.block{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			min-height: 100vh;
+		}
+
+		p {
+			margin-bottom: 20px;
+			opacity: 0;
+			transform: translateY(10px);
+			animation: fadeUp 0.6s ease forwards;
+		}
+
+		@keyframes fadeUp {
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
